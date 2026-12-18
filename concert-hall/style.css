@@ -1,0 +1,56 @@
+/* ===== Concert Hall styles ===== */
+
+/* --- Page layout --- */
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 640px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+  line-height: 1.6;
+  background: #f3eefc
+}
+
+/* --- Starry purple card around an audio player --- */
+.stage {
+  position: relative;
+  overflow: hidden;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  text-align: center;
+  color: #f3eaff;
+  /* Purple colors: darkest first */
+  background: linear-gradient(160deg, #1b1035, #3b1f6b 60%, #6a3fa0);
+  box-shadow: 0 10px 30px rgba(59, 31, 107, 0.35);
+}
+
+/* Stars: each line is one star. "at X% Y%" sets its position. */
+.stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 12% 20%, #fff 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 30% 82%, #fff 0 1px, transparent 2px),
+    radial-gradient(circle at 52% 12%, #ffe9a8 0 2px, transparent 3.5px),
+    radial-gradient(circle at 68% 88%, #fff 0 1px, transparent 2px),
+    radial-gradient(circle at 85% 22%, #fff 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 94% 80%, #ffe9a8 0 2px, transparent 3.5px),
+    radial-gradient(circle at 22% 50%, #d9c2ff 0 1px, transparent 2px),
+    radial-gradient(circle at 6% 85%, #fff 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 38% 8%, #fff 0 1px, transparent 2px),
+    radial-gradient(circle at 75% 10%, #d9c2ff 0 1px, transparent 2px),
+    radial-gradient(circle at 60% 92%, #fff 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 97% 50%, #fff 0 1px, transparent 2px);
+  animation: twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: 0.5; }
+  to   { opacity: 1; }
+}
+
+.stage audio {
+  position: relative;
+  width: 100%;
+}

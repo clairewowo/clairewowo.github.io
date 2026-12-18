@@ -1,0 +1,11 @@
+/* ===== Office page styles ===== */
+
+/* --- Page layout --- */
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 640px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+  line-height: 1.6;
+  background: #f3eefc; /* light purple */
+}
