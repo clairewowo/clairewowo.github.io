@@ -2,12 +2,17 @@
 
 /* --- Page layout --- */
 body {
-  font-family: system-ui, sans-serif;
-  max-width: 640px;
+  /* Mali: rounded, slightly handwritten (loaded from Google Fonts in index.html) */
+  font-family: "Merriweather", "Comic Sans MS", sans-serif;
+  max-width: 860px;
   margin: 4rem auto;
   padding: 0 1rem;
   line-height: 1.6;
-  background: #f3eefc
+  background: #f3eefc;
+}
+
+h1 {
+  font-weight: 600;
 }
 
 /* --- Starry purple card around an audio player --- */

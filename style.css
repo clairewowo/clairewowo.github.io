@@ -2,8 +2,8 @@
 
 /* --- Page layout --- */
 body {
-  font-family: system-ui, sans-serif;
-  max-width: 640px;
+  font-family: "Roboto Mono", monospace;
+  max-width: 860px;
   margin: 4rem auto;
   padding: 0 1rem;
   line-height: 1.6;

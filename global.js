@@ -28,13 +28,36 @@ for (const p of pages) {
 
 const style = document.createElement('style');
 style.textContent = `
-  .room-nav { display: flex; gap: 0.75rem; margin-bottom: 2rem; }
-  .room-button {
-    padding: 0.5rem 1.1rem; border: 2px solid #333; border-radius: 999px;
-    text-decoration: none; color: #333; font-weight: 600;
+  /* A row of folder-style tabs sitting on a line */
+  .room-nav {
+    display: flex;
+    gap: 0.25rem;
+    margin: 0 0 2rem;
+    border-bottom: 2px solid #3b1f6b;
   }
-  .room-button:hover { background: #333; color: #fff; }
-  .room-button.current { background: #333; color: #fff; }
+  .room-button {
+    padding: 0.45rem 1.1rem;
+    margin-bottom: -2px;              /* overlap the line so the current tab joins the page */
+    border: 2px solid transparent;
+    border-radius: 10px 10px 0 0;
+    text-decoration: none;
+    color: #5b4a7a;
+    font-weight: 600;
+  }
+  .room-button:hover {
+    background: #e6dcf7;
+    color: #3b1f6b;
+  }
+  .room-button.current {
+    border-color: #3b1f6b;
+    border-bottom-color: #f3eefc;     /* same as the page background */
+    background: #f3eefc;
+    color: #3b1f6b;
+  }
 `;
 document.head.append(style);
-document.body.prepend(nav);
+
+// Put the tabs right below the page's main heading (or at the top if there is none).
+const heading = document.querySelector('h1');
+if (heading) heading.after(nav);
+else document.body.prepend(nav);
