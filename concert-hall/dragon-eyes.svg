@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130">
+  <!-- Original dragon eyes: rounded almond shape, emerald with a gold center and rim -->
+  <defs>
+    <radialGradient id="iris" cx="50%" cy="50%" r="55%">
+      <stop offset="0.4" stop-color="#e9c65a"/>
+      <stop offset="0.7" stop-color="#3fb573"/>
+      <stop offset="1" stop-color="#0c5a41"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <g id="eye">
+      <path d="M12 42 C40 10 122 14 148 84 C118 122 36 122 12 42Z" fill="#2fae74" opacity="0.5" filter="url(#glow)"/>
+      <path d="M12 42 C40 10 122 14 148 84 C118 122 36 122 12 42Z" fill="url(#iris)" stroke="#c9a84a" stroke-width="3"/>
+      <!-- pupil: widen it by moving 42 and 122 further apart -->
+      <path d="M82 29 Q122 66 82 105 Q42 66 82 29Z" fill="#08140f" stroke="#08140f" stroke-width="8" stroke-linejoin="round"/>
+      <!-- brow ridge and three small scales -->
+      <path d="M4 32 C36 -4 130 2 158 74" fill="none" stroke="#3f7468" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#3f7468">
+        <path d="M6 66 l8 8 l-4 10 l-8 -8Z"/>
+        <path d="M18 86 l9 7 l-3 10 l-9 -7Z"/>
+        <path d="M36 104 l10 5 l-1 10 l-10 -5Z"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#eye" x="50"/>
+  <use href="#eye" transform="translate(430 0) scale(-1 1)"/>
+</svg>

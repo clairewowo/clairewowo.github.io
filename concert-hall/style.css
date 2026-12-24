@@ -59,3 +59,22 @@ h1 {
   position: relative;
   width: 100%;
 }
+
+
+/* --- Dragon-eyes card (used together with .stage) --- */
+.stage.dragon {
+  padding-top: 11rem;                 /* room for the eyes above the player */
+  background: linear-gradient(160deg, #0b1f24, #12383a 60%, #1f5a4c);
+  box-shadow: 0 10px 30px rgba(18, 56, 58, 0.35);
+}
+
+/* Replaces the stars with the eyes drawn in dragon-eyes.svg */
+.stage.dragon::before {
+  background: url("dragon-eyes.svg") center 1.5rem / min(90%, 480px) 8.125rem no-repeat;
+  animation-name: eye-glow;
+}
+
+@keyframes eye-glow {
+  from { opacity: 0.75; }
+  to   { opacity: 1; }
+}
